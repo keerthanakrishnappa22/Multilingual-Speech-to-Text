@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Speech To Text Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Speech To Text</h1>
+
+        <p class="subtitle">
+            Real-Time Multilingual Speech Recognition
+        </p>
+
+        <div class="record-section">
+
+            <h2>Record Your Speech</h2>
+
+            <p>Click the button below to start recording.</p>
+
+            <div class="buttons">
+
+                <button id="startBtn" onclick="startRecording()">
+                    🎙️ Start Recording
+                </button>
+
+                <button id="stopBtn" onclick="stopRecording()" disabled>
+                    ⏹️ Stop Recording
+                </button>
+
+            </div>
+
+            <p id="status">Status: Ready</p>
+
+        </div>
+
+        <div class="result-section">
+
+            <h2>Transcription Result</h2>
+
+            <p><strong>Detected Language:</strong>
+                <span id="language">Not detected</span>
+            </p>
+
+            <textarea id="transcription"
+                placeholder="Your transcribed speech will appear here..."
+                readonly></textarea>
+
+        </div>
+
+        <div class="history-section">
+
+            <h2>Previous Transcriptions</h2>
+
+            <button onclick="loadHistory()">
+                View History
+            </button>
+
+            <div id="history"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
